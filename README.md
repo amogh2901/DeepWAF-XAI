@@ -567,5 +567,5 @@ Repository: [amogh2901/DeepWAF-XAI](https://github.com/amogh2901/DeepWAF-XAI)
 ---
 
 <p align="center">
-  Made with ❤️ for safer web applications · <strong>DeepWAF-XAI / ThreatShield DL</strong>
+  Made with ❤️ for safer web applications · <strong>DeepWAF-XAI </strong>
 </p>
